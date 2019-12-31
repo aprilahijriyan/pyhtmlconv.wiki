@@ -1,0 +1,5 @@
+Anda perlu menginstall `wkhtmltopdf <https://wkhtmltopdf.org/>`_, sebelum menginstall modul ini.
+
+.. code-block:: bash
+
+    pip install pyhtmlconv
